@@ -1,0 +1,208 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#efefef;
+    line-height:1.6;
+}
+
+/* Container */
+
+.container{
+    width: 1200px;
+    max-width: 100%;
+    padding: 20px;
+    margin: auto;
+}
+
+/* Header */
+
+/* header{
+    background:white;
+} */
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+a {
+    text-decoration: none;
+    color: #000
+}
+a:hover {
+    color: #e6a563;
+}
+nav {
+    padding: 10px;
+    margin-bottom: 2em;
+}
+nav img {
+    width: 250px;
+}
+nav ul {
+    list-style-type: none;
+}
+.button {
+    background-color: #e6a563;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 0;
+}
+
+/* Hero Section */
+
+.hero{
+    background:#FFCF83;
+    padding:60px 0;
+}
+
+.hero .container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero img{
+    flex:1;
+    max-width:400px;
+}
+
+/* Button */
+
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#e6a563;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* Features */
+
+.features{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    padding:60px 0;
+}
+
+.features h2{
+    text-align:center;
+}
+
+.feature-block{
+    display:flex;
+    flex-direction:column;    
+    align-items:center;
+    text-align:center;
+    margin: 10px;
+    padding: 20px;
+    background-color:white;
+}
+
+.features img{
+    width:100%;
+    max-width:300px;
+}
+
+.features > div{
+    display:flex;
+    gap:20px;
+    justify-content:space-between;
+}
+
+/* Testimonials */
+
+.testimonials{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    background:#222e50;
+    padding:20px;
+}
+
+.testimonials h2{
+    text-align:center;
+    color: white;
+}
+
+.testimonials > div{
+    display:flex;
+    gap:20px;
+    justify-content:space-between;
+}
+
+.testimonial-block{
+    display:flex;
+    flex-direction:column;    
+    align-items:center;
+    text-align:center;
+    margin: 10px;
+    padding: 20px;
+    background-color: white;
+}
+
+
+/* Team */
+.team{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    padding:60px 0;
+}
+
+.team h2{
+    text-align:center;
+}
+
+.team-block{
+    display:flex;
+    flex-direction:column;    
+    align-items:center;
+    text-align:center;
+    margin: 10px;
+    padding: 20px;
+}
+
+.team img{
+    width:100%;
+    max-width:150px;
+}
+
+.team > div{
+    display:flex;
+    gap:20px;
+    justify-content:space-between;
+}
+
+/* Footer */
+
+footer{
+    background:#333;
+    color:white;
+}
+
+footer .container{
+    text-align:center;
+}
